@@ -47,6 +47,17 @@ The project uses an HR workforce dataset containing employee-related information
 
 The dataset was analyzed to understand workforce composition and employment patterns.
 
+## Dataset Source
+
+The original dataset was obtained from:
+
+Irene-arch – HR Dashboard MySQL & Power BI
+
+Source:
+https://github.com/Irene-arch/HR-Dashboard-MySQL-PowerBI
+
+The dataset was used for educational and portfolio purposes.
+
 ## 6. Data Cleaning
 
 Data cleaning was performed using MySQL to improve data quality and prepare the dataset for analysis.
@@ -165,6 +176,9 @@ Establish regular HR reporting to monitor employee turnover, workforce growth, a
 
 ```text
 Human-Resources-Workforce-Analysis/
+│
+├── Data/
+│   └── HR_Employee_Data_Anonymized.csv
 │
 ├── SQL/
 │   ├── HR_Data_Cleaning.sql
