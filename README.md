@@ -47,16 +47,15 @@ The project uses an HR workforce dataset containing employee-related information
 
 The dataset was analyzed to understand workforce composition and employment patterns.
 
-## Dataset Source
+**Dataset Source and Privacy**
 
-The original dataset was obtained from:
+The original dataset was obtained from [Irene-arch's HR Dashboard MySQL & Power BI repository](https://github.com/Irene-arch/HR-Dashboard-MySQL-PowerBI).
 
-Irene-arch – HR Dashboard MySQL & Power BI
+A separate anonymized version is provided in this repository for demonstration and portfolio purposes. Direct employee identifiers and selected personal information have been removed or transformed to reduce privacy risks.
 
-Source:
-https://github.com/Irene-arch/HR-Dashboard-MySQL-PowerBI
+The published anonymized dataset is provided as a reference dataset and may not reproduce the exact results shown in the original SQL analysis and Power BI dashboard due to the transformation of birthdate values.
 
-The dataset was used for educational and portfolio purposes.
+The original analysis and dashboard were developed using the source dataset.
 
 ## 6. Data Cleaning
 
