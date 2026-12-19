@@ -9,7 +9,7 @@ FROM hr;
 
 -- we want to rename column
 ALTER TABLE hr
-CHANGE COLUMN ï»¿id emp_id VARCHAR(15) NULL;
+CHANGE COLUMN id emp_id VARCHAR(15) NULL;
 
 -- we want to check the data type for each column
 DESCRIBE hr;
